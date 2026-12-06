@@ -1480,10 +1480,9 @@ var sel=el("goalPlayer");sel.innerHTML="";
 var assist=el("goalAssist");assist.innerHTML='<option value="">Aucun passeur</option>';
 team.forEach(function(p,i){
 if(i<16&&!p.role){
-var status=p.active===true?" · sur le terrain":(isPlayerExpelled(side,i)?" · expulsé":(isPlayerTemporarilyExcluded(side,i)?" · exclusion temporaire":" · sorti / remplaçant"));
-var o=document.createElement("option");o.value=i;o.textContent=playerLabel(p,i)+status;
+var o=document.createElement("option");o.value=i;o.textContent=playerLabel(p,i);
 sel.appendChild(o);
-var a=document.createElement("option");a.value=i;a.textContent=playerLabel(p,i)+status;
+var a=document.createElement("option");a.value=i;a.textContent=playerLabel(p,i);
 assist.appendChild(a);
 }
 });
